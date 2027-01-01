@@ -63,7 +63,8 @@ jobs:
           set -euo pipefail
           name="ex-index-${GITHUB_REF_NAME}-${{ matrix.target }}"
           mkdir -p "dist/$name"
-          cp "target/${{ matrix.target }}/release/ex-index${{ matrix.exe }}" README.md LICENSE-MIT LICENSE-APACHE "dist/$name/"
+          cp "target/${{ matrix.target }}/release/ex-index${{ matrix.exe }}" README.md LICENSE "dist/$name/"
+          cp crates/ex-index/assets/shadcn/LICENSE "dist/$name/LICENSE-shadcn-html"
           cd dist
           if [ "${{ matrix.exe }}" = ".exe" ]; then
             7z a "$name.zip" "$name" >/dev/null
