@@ -275,5 +275,5 @@ It smoke-tests `/healthz` on each runnable target and attaches the archives to a
 
 ## License
 
-MIT OR Apache-2.0. The vendored shadcn-html CSS is MIT-licensed; see
+BSD-2-Clause; see `LICENSE`. The vendored shadcn-html CSS is MIT-licensed; see
 `crates/ex-index/assets/shadcn/LICENSE`.

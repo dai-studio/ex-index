@@ -4,3 +4,6 @@
 *.pdb
 .DS_Store
 .envrc
+.env*
+.dev.vars*
+!.env.example
